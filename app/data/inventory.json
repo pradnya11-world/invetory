@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "dell",
+      "quantity": 1,
+      "cupboard": 1,
+      "shelf": "A",
+      "category": "Master",
+      "serialNumber": "5858",
+      "modelNumber": "6+5",
+      "id": "C1-A-001"
+    },
+    {
+      "name": "deel",
+      "quantity": 1,
+      "cupboard": 1,
+      "shelf": "A",
+      "category": "Phones and Tablets",
+      "serialNumber": "",
+      "modelNumber": "3",
+      "id": "C1-A-002"
+    }
+  ],
+  "lastAction": "Added item: deel (C1-A-002)"
+}
